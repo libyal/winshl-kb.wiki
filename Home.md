@@ -18,4 +18,4 @@ Shell Resource
 
 ### Also see
 
-* [libfwps](https://github.com/libyal/libfwps/); library to access Windows Property Store data types
+* [libfwsi](https://github.com/libyal/libfwsi/); library to access the Windows Shell Item format
