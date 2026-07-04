@@ -7,9 +7,9 @@ Shell Resource
 
 ### Project status
 
-[Github Actions](https://github.com/libyal/winshl-kb/actions) | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/) | [PyPI](https://pypi.python.org/pypi)
---- | --- | --- | ---
-![test_docker](https://github.com/libyal/winshl-kb/workflows/test_docker/badge.svg) | [![Build status](https://ci.appveyor.com/api/projects/status/5t0gn8kxgcwtv2hu?svg=true)](https://ci.appveyor.com/project/joachimmetz/winshl-kb) | [![codecov](https://codecov.io/gh/libyal/winshl-kb/branch/master/graph/badge.svg)](https://codecov.io/gh/libyal/winshl-kb) | [![PyPI version](https://badge.fury.io/py/winshl.svg)](https://badge.fury.io/py/winshl)
+[Github Actions](https://github.com/libyal/winshl-kb/actions) | [Codecov](https://codecov.io/) | [PyPI](https://pypi.python.org/pypi)
+--- | --- | ---
+![test_docker](https://github.com/libyal/winshl-kb/workflows/test_docker/badge.svg) | [![codecov](https://codecov.io/gh/libyal/winshl-kb/branch/master/graph/badge.svg)](https://codecov.io/gh/libyal/winshl-kb) | [![PyPI version](https://badge.fury.io/py/winshl.svg)](https://badge.fury.io/py/winshl)
 
 ### Dependencies
 
